@@ -1,0 +1,12 @@
+{
+    "servers": {
+        "mcp-chrome": {
+            "transport": "stdio",
+            "command": "rubik_mcp",
+            "args": ["--stdio"],
+            "env": {
+                "CONFLUENCE_API_KEY": "TEST_KEY_VALUE"
+            }
+        }
+    }
+}

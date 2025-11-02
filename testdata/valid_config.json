@@ -1,0 +1,17 @@
+{
+    "servers": {
+        "rubik": {
+            "transport": "stdio",
+            "command": "rubik_mcp",
+            "args": ["--stdio"],
+            "env": {
+                "CONFLUENCE_API_KEY": "TEST_KEY_VALUE"
+            }
+        },
+        "chrome": {
+            "transport": "stdio",
+            "command": "npx",
+            "args": ["-y", "chrome-devtools-mcp@latest", "--browserUrl", "http://127.0.0.1:9222"]
+        }
+    }
+}
