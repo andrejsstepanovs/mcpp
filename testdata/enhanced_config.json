@@ -1,0 +1,38 @@
+{
+  "servers": {
+    "enhanced": {
+      "transport": "stdio",
+      "command": "enhanced-mcp-server",
+      "args": ["--stdio", "--verbose"],
+      "description": "Enhanced test server",
+      "env": {
+        "API_KEY": "test-key",
+        "DEBUG": "true"
+      },
+      "timeout": "60s",
+      "disabled": false,
+      "healthCheck": true,
+      "maxRetries": 5,
+      "workingDir": "/tmp"
+    }
+  },
+  "global": {
+    "defaultTimeout": "45s",
+    "maxSessions": 15,
+    "healthCheck": true,
+    "logLevel": "debug",
+    "healthCheckInterval": "60s",
+    "sessionIdleTimeout": "10m",
+    "enableMetrics": true,
+    "metricsPort": 8080
+  },
+  "logging": {
+    "level": "debug",
+    "format": "json",
+    "output": "/var/log/mcpp.log",
+    "maxSize": 200,
+    "maxBackups": 5,
+    "maxAge": 30,
+    "compress": true
+  }
+}

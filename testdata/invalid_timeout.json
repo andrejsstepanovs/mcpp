@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "test": {
+      "transport": "stdio",
+      "command": "test-command",
+      "timeout": "-5s"
+    }
+  }
+}

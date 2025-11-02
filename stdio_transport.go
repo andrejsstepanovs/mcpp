@@ -61,7 +61,6 @@ func (t *StdioTransport) startSession(_ context.Context) (*StdioSession, error) 
 	}
 
 	session.startBackgroundTasks()
-	//log.Printf("MCP Session: Started session with PID %d for command: %s %v", session.cmd.Process.Pid, t.config.Command, t.config.Args)
 
 	if t.config.Command == "docker" {
 		time.Sleep(2 * time.Second)

@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "test": {
+      "transport": "stdio",
+      "command": "test-command"
+    }
+  },
+  "logging": {
+    "level": "invalid_level",
+    "format": "text",
+    "output": "stderr"
+  }
+}
